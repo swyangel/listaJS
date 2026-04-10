@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Estrutura para Lista JS</title>
+    <style>
+        .dark-theme { background: #222; color: #fff; }
+        .quadrado { width: 100px; height: 100px; background: red; }
+        #modal { display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.8); justify-content:center; align-items:center; }
+        .acc-content { display:none; padding:10px; background:#f0f0f0; color:#000; }
+    </style>
+</head>
+<body>
+
+    <h1 id="id-titulo">Texto Original</h1>
+
+    <p class="texto">Parágrafo A</p>
+    <p class="texto">Parágrafo B</p>
+
+    <p>Total de itens: <span id="total">0</span></p>
+    <ul id="lista-base">
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+    </ul>
+    <button id="btn-remover">Remover Último (Ex 10)</button>
+
+    <section>
+        <button id="btn-alerta">Exibir Alert (Ex 4)</button>
+        <hr>
+        <input type="text" id="input-valor" placeholder="Digite algo para o console">
+        <button id="btn-enviar">Enviar Valor (Ex 5)</button>
+        <hr>
+        <img id="foto" src="https://via.placeholder.com/100" alt="Imagem original">
+        <button id="btn-img">Trocar Imagem (Ex 6)</button>
+        <hr>
+        <div id="caixa" class="quadrado"></div>
+        <button id="btn-estilo">Mudar Div (Ex 7)</button>
+        <hr>
+        <button id="btn-tema">Alternar Tema Dark (Ex 8)</button>
+    </section>
+
+    <div id="div-vazia" style="border: 1px dashed #ccc; padding: 10px; margin: 10px 0;"></div>
+    <button id="btn-criar">Adicionar Parágrafo (Ex 9)</button>
+
+    <section>
+        <input type="text" id="input-txt" placeholder="Pressione Enter (Ex 11)">
+        <form id="meu-form">
+            <button type="submit">Enviar Form (PreventDefault - Ex 12)</button>
+        </form>
+        <button id="btn-click">Apenas um Clique (Ex 14)</button>
+    </section>
+
+    <section>
+        <h3>Todo List e Filtro</h3>
+        <input type="text" id="in-todo" placeholder="Nova tarefa...">
+        <button id="add-todo">Adicionar (Ex 15)</button>
+        <br><br>
+        <input type="text" id="busca" placeholder="Filtrar nomes (Ex 17)">
+        <ul id="ul-todo">
+            <li>João</li>
+            <li>Maria</li>
+            <li>Carlos</li>
+        </ul>
+    </section>
+
+    <button id="abrir-modal">Abrir Modal (Ex 18)</button>
+    <div id="modal">
+        <div style="background:white; padding:20px; color:black;">
+            Conteúdo do Modal
+            <button id="fechar-modal">Fechar</button>
+        </div>
+    </div>
+
+    <section>
+        <input type="password" id="pass" placeholder="Senha (Ex 19)">
+        <p id="msg-senha"></p>
+    </section>
+
+    <section>
+        <button class="acc-btn">Pergunta 1</button>
+        <div class="acc-content">Resposta 1</div>
+        <button class="acc-btn">Pergunta 2</button>
+        <div class="acc-content">Resposta 2</div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
